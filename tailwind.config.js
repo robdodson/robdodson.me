@@ -5,7 +5,7 @@ module.exports = {
   // https://colorhunt.co/palette/cdf0eaf9f9f9f6c6eafaf4b7
   theme: {
     fontFamily: {
-      sans: ['Lora', 'Georgia', 'serif'],
+      sans: ['Lora', '"Lora Fallback"', 'Georgia', 'serif'],
     },
     colors: {
       white: '#f6f7f4',
