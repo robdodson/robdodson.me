@@ -26,6 +26,7 @@
     "slugify": "^1.4.0"
   },
   "devDependencies": {
+    "@11ty/eleventy-img": "^6.0.4",
     "@rollup/plugin-commonjs": "^17.1.0",
     "@rollup/plugin-node-resolve": "^11.2.0",
     "@tailwindcss/typography": "^0.5.2",

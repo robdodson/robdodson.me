@@ -6,6 +6,11 @@
   command = "npm run dev"
   publish = "dist"
 
+[[headers]]
+  for = "/fonts/lora-v37/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 # Old Polycasts and YouTube videos
 [[redirects]]
   from = "/polycasts-09-switching-up-content-with-core-pages*"
