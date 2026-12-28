@@ -15,6 +15,19 @@
   {% set paginationNextUrl = '/archive' %}
 {% endif %}
 
+{% block head %}
+  <script type="speculationrules">
+    {
+      "prefetch": [
+        {
+          "where": { "selector_matches": "main a[href^='/posts/']" },
+          "eagerness": "moderate"
+        }
+      ]
+    }
+  </script>
+{% endblock %}
+
 {% block content %}
   <article class="space-y-6 md:space-y-10">
     <div class="space-y-3">
