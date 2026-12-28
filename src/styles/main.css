@@ -60,6 +60,11 @@ figcaption {
   padding-left: 1rem;
 }
 
+lite-youtube:not(:defined) {
+  display: block;
+  aspect-ratio: 16 / 9;
+}
+
 iframe {
   aspect-ratio: 16 / 9;
   height: 100%;
